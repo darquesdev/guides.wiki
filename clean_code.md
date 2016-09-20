@@ -4,7 +4,11 @@
 
 # Guía de desarrollo Java
 
-#### 0. Enchufa el f*** SonarLint!
+#### 0. Análisis estático de código
+
+**Pregunta**: ¿Confirmado que no tienes errores bloqueantes ni críticos en SonarLint? 
+
+* Enchufa el f*** SonarLint y dale amor!
 
 #### 1. [Regla del Boy Scout](#toc_11)
 
