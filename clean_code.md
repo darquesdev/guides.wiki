@@ -656,5 +656,5 @@ if (attributeExists("username")) {
 #### Organizar los cambios
 #### Aislarnos de los cambios
 
-[bad]: /java/documentacion/raw/master/guides/coding/img/incorrect.png "Mal"
-[good]: /java/documentacion/raw/master/guides/coding/img/correct.png "Bien"
+[bad]: guides/img/bad.png "Mal"
+[good]: guides/img/good.png "Bien"
