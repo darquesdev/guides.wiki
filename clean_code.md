@@ -8,10 +8,16 @@
 
 #### 1. [Regla del Boy Scout](#toc_11)
 
-*"Deja el campamento más limpio de como lo encontraste"*. 
 **Pregunta**: ¿Después de tu cambio, el código está mejor o peor que al principio?
 
+*"Deja el campamento más limpio de como lo encontraste"*. 
+
 #### 2. [Nombres con sentido](#toc_12)
+
+**Pregunta**: ¿Has elegido un nombre que explique... 
+  * por qué existe? 
+  * qué hace, cuál es su propósito?
+  * y cómo es usada?
 
 * Usar nombres con sentido, que revelen la intención, prununciables y buscables
 * Para una clase debemos usar sustantivos *(Cell, Product, Client)*
