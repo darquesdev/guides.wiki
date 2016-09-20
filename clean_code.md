@@ -64,12 +64,16 @@
 
 #### 7. [Procesar errores](#toc_17)
 
+**Pregunta**: ¿Estás seguro de que es una excepción y que sabes qué hacer con ella?, si te has decidido a manejarla, ¿lo has hecho aparte de la lógica y has informado como es debido?
+
+* Las excepciones son cosas que nunca tuvieron que haber pasado, nunca controlar el flujo con ellas
 * Usar excepciones en lugar de devolver códigos de error
 * Captura excepciones cuando sepas qué hacer con ellas sino deja que se "eleven"
 * Opta por *Unchecked Exceptions*. Son menos intrusivas y elige cuáles quieres manejar
 * Extrae el manejo de errores a otra función (el manejo de errores ya es una cosa y no queremos violar el SRP)
 * Escribir los *try-catch-finally* al principio
 * Cada excepción debe contener la información necesaria para determinar cuál fue el error (contexto!)
+* Al capturar una excepción o bien relánzala o inclúyela en el log (NUNCA ambas)
 * Evitar devolver **Null** *(Optional, emptyList())*. Nunca pasar **Null** como parámetro
 * Envolver las excepciones de librerías de terceros *(RegistroElectronico, @firma)*
 
