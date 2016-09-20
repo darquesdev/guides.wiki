@@ -1,4 +1,6 @@
-![mal](guides/img/bad.png)# Guía de desarrollo Java
+![mal](https://github.com/darquesdev/guides/blob/master/img/bad.png)
+
+# Guía de desarrollo Java
 
 #### 0. Enchufa el f*** SonarLint!
 
