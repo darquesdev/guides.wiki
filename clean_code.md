@@ -1,3 +1,7 @@
+[bad]: (https://github.com/darquesdev/guides/blob/master/img/bad.png) "Mal"
+[good]: (https://github.com/darquesdev/guides/blob/master/img/good.png) "Bien"
+
+
 # Guía de desarrollo Java
 
 #### 0. Enchufa el f*** SonarLint!
@@ -656,5 +660,3 @@ if (attributeExists("username")) {
 #### Organizar los cambios
 #### Aislarnos de los cambios
 
-[bad]: (https://github.com/darquesdev/guides/blob/master/img/bad.png) "Mal"
-[good]: (https://github.com/darquesdev/guides/blob/master/img/good.png) "Bien"
