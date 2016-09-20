@@ -22,6 +22,8 @@
 
 #### 3. [Funciones](#toc_13)
 
+**Pregunta**: ¿Estás seguro de que no se puede reducir el número de cosas que hace, las líneas que tiene y los argumentos de entrada? 
+
 * Tiene que ser pequeña (como máximo 20 líneas)
 * Una función hace una única cosa y tiene que hacerla bien
 * Usar nombres descriptivos, no te asustes si llegan a ser gigantes
@@ -32,6 +34,8 @@
 
 #### 4. [Comentarios](#toc_14)
 
+**Pregunta**: ¿Estás seguro de que no puedes puedes expresar esa idea en el código? 
+
 * No comentes un mal código, reescríbelo!
 * Explícate con el código. Los comentarios suelen compensar nuestra incapacidad de hacerlo correctamente
 * Difícil mantenimiento. Mejor no tener comentarios a comentarios desactualizados
@@ -40,17 +44,23 @@
 
 #### 5. [Formato](#toc_15)
 
+**Pregunta**: ¿Puede leerse de arriba a abajo y no va a romper el formato del resto del equipo? 
+
 * Funciones dependientes verticalmente cerca
 * Variables se declaran tan cerca de su uso como sea posible
 * Indentación (Eclipse code formatter)
-* Lo imprescondible es que todo el equipo siga las mismas reglas
+* Lo imprescindible es que todo el equipo siga las mismas reglas
 
 #### 6. [Objetos y estructuras de datos](#toc_16)
+
+**Pregunta**: ¿Estás utilizando un objeto o una estructura de datos?, ¿has sido consecuente? 
 
 * Podemos elegir si usar objetos o estructuras de datos. No mezclar
 * Objetos: esconden sus datos y exponen funciones que permitan manipularlos. Comportamiento en clases hijas
 * Las estructuras exponen datos. El comportamiento está en la clase padre
 * Ley de Demeter: Nunca hablar con extraños *(ctxt.getOptions().getScratchDir().getAbsolutePath())*
+
+**Nota**: Si siempre usas estructuras de datos con lenguaje procedural tendrías que plantearte por qué programas con un OOP como Java
 
 #### 7. [Procesar errores](#toc_17)
 
