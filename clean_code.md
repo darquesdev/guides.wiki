@@ -104,10 +104,13 @@
 
 #### 10. [Clases](#toc_20)
 
-**Pregunta**: ¿Estás seguro de que esta clase no podría tener menos responsabilidades y de que has escogido un nombre acorde a tal propósito? ¿No son muchas líneas?
+**Pregunta**: ¿Estás seguro de que esta clase no podría tener menos responsabilidades y de que has escogido un nombre acorde a tal propósito?, ¿no son muchas líneas?, ¿es fácil probarla?
 
 * Deben ser pequeñas (200 líneas debería ser suficiente)
 * Deben tener las mínimas responsabilidades posibles *(SRP)*. "Sólo una razón para cambiar"
+* Debería poder probarse con un test unitario: Alta cohesión y débil acoplamiento
+* Favorecer el uso de interfaces por delante de clases concretas
+* Empaquetar funcionalidades o grupos de cambios relacionados
 
 ## 1. Regla del Boy Scout
 
