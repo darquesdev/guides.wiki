@@ -14,7 +14,7 @@
 
 **Pregunta**: ¿Después de tu cambio, el código está mejor o peor que al principio?
 
-*"Deja el campamento más limpio de como lo encontraste"*. 
+*"Deja el campamento más limpio de como lo encontraste"*
 
 #### 2. [Nombres con sentido](#toc_12)
 
