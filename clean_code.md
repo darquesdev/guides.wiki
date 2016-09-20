@@ -83,11 +83,15 @@
 
 #### 8. [Límites](#toc_18)
 
+**Pregunta**: ¿Has utilizado tu lenguaje de dominio para ponerte en contacto con un servicio externo?, ¿podrías crear un "doble" del servicio? 
+
 * Crear una Interfaz para relacionarse con un API externa utilizando nuestro lenguaje de dominio
 * Crear adaptadores para código que aún no existe
 
 
 #### 9. [Pruebas de unidad](#toc_19)
+
+**Pregunta**: ¿Puedes demostrar la funcionalidad que "aportas" con un test automático?, ¿has utilizado un test unitario o de integración?
 
 * Se debe dar la misma importancia al código de test que al de producción
 * Los tests permiten que el código de producción se pueda modificar sin temor a introducir nuevos errores, asegurando su mantenibilidad
@@ -100,7 +104,9 @@
 
 #### 10. [Clases](#toc_20)
 
-* Deben ser pequeñas
+**Pregunta**: ¿Estás seguro de que esta clase no podría tener menos responsabilidades y de que has escogido un nombre acorde a tal propósito? ¿No son muchas líneas?
+
+* Deben ser pequeñas (200 líneas debería ser suficiente)
 * Deben tener las mínimas responsabilidades posibles *(SRP)*. "Sólo una razón para cambiar"
 
 ## 1. Regla del Boy Scout
