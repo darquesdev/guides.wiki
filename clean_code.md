@@ -14,10 +14,7 @@
 
 #### 2. [Nombres con sentido](#toc_12)
 
-**Pregunta**: ¿Has elegido un nombre que explique... 
-  * por qué existe? 
-  * qué hace, cuál es su propósito?
-  * y cómo es usada?
+**Pregunta**: ¿Has elegido un nombre que explique...: por qué existe; qué hace (propósito); y cómo es usada?
 
 * Usar nombres con sentido, que revelen la intención, prununciables y buscables
 * Para una clase debemos usar sustantivos *(Cell, Product, Client)*
